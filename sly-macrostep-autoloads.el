@@ -1,4 +1,4 @@
-;;; sly-macrostep-autoloads.el --- automatically extracted autoloads
+;;; sly-macrostep-autoloads.el --- automatically extracted autoloads  -*- lexical-binding: t -*-
 ;;
 ;;; Code:
 
